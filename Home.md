@@ -10,4 +10,4 @@ Routes that the user can navigate to in the browser.
 Routes on the backend that the frontend will fetch to for data.
 
 ## [Database Schema](https://github.com/ShawnBoyle7/algovisuo/wiki/Database-Schema)
-My schema for the database structure of Algovisuo.
+The schema for the database structure of Algovisuo.
