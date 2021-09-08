@@ -30,12 +30,11 @@
 * Users can leave comments on lessons
 * Users can update and delete their own comments
 
-# 7. REPL *
+# 7. REPL (Bonus)
 
 * Integration on each lesson page 
 * Syntax highlighting *
 
-# 8. Likes * 
+# 8. Likes (Bonus)
 
 * Users can upvote/downvote lessons
-
