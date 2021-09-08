@@ -4,6 +4,7 @@
 * Profile Page
 * Editable User Information
 * Demo
+* Profile Picture *
 
 # 2. Search
 
