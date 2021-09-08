@@ -1,4 +1,4 @@
-Welcome to the Algovisuo wiki!
+# Welcome to the Algovisuo wiki!
 
 ## [Feature List](https://github.com/ShawnBoyle7/algovisuo/wiki/Feature-List)
 List of features for Algovisuo.
