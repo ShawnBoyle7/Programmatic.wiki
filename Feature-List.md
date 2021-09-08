@@ -25,16 +25,11 @@
 * Courses for computer science concepts
 * Each course will have many lessons 
 
-# 6. Comments
-
-* Users can leave comments on lessons
-* Users can update and delete their own comments
-
-# 7. REPL (Bonus)
+# 6. REPL *
 
 * Integration on each lesson page 
 * Syntax highlighting *
 
-# 8. Likes (Bonus)
+# 7. Likes *
 
 * Users can upvote/downvote lessons
