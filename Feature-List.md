@@ -34,3 +34,7 @@
 # 7. Likes *
 
 * Users can upvote/downvote lessons
+
+# 8. AWS Integration *
+
+* Users can upload profile pictures
