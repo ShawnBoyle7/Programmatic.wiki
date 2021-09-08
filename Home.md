@@ -11,3 +11,6 @@ Routes on the backend that the frontend will fetch to for data.
 
 ## [Database Schema](https://github.com/ShawnBoyle7/algovisuo/wiki/Database-Schema)
 The schema for the database structure of Algovisuo.
+
+## [User Stories](https://github.com/ShawnBoyle7/algovisuo/wiki/User-Stories)
+User stories for how the website should navigate.
