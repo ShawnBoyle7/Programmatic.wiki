@@ -34,3 +34,20 @@
 
 > Fetches data for a specific lesson
 
+## Comments:
+
+**POST** `/api/comments`
+
+> Creates a new comment for a lesson
+
+**GET** `/api/lessons/:lessonId/comments`
+
+> Fetches data for all comments on a lesson
+
+**PUT** `/api/comments/:commentId`
+
+> Updates a user's comment on a lesson
+
+**DELETE** `/api/comments/:commentId`
+
+> Deletes a user's comment on a lesson
