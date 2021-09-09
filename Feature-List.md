@@ -12,19 +12,19 @@
 * A limited number of results are displayed in a dynamic dropdown
 * All results are displayed in a dedicated search results page 
 
-# 3. Comments
+# 3. Curriculum
 
-* Users can leave comments on lessons
-* Users can update and delete their own comments
+* Courses for computer science concepts
+* Each course will have many lessons 
 
 # 4. Algorithm Visualization
 
 * Each algorithm lesson page will have visualizations
 
-# 5. Curriculum
+# 5. Comments
 
-* Courses for computer science concepts
-* Each course will have many lessons 
+* Users can leave comments on lessons
+* Users can update and delete their own comments
 
 # 6. REPL *
 
