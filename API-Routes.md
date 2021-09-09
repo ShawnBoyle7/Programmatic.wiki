@@ -34,7 +34,7 @@
 
 > Fetches data for a specific lesson
 
-## Comments:
+# Comments:
 
 **POST** `/api/comments`
 
@@ -51,3 +51,21 @@
 **DELETE** `/api/comments/:commentId`
 
 > Deletes a user's comment on a lesson
+
+# Path:
+
+**POST** `/api/aspirations`
+
+> Creates a new aspiration
+
+**GET** `/api/users/:userId/aspirations`
+
+> Fetches data for a user's aspirations
+
+**PUT** `/api/aspirations/:aspirationId`
+
+> Updates a user's aspiration status
+
+**DELETE** `/api/aspirations/:aspirationId`
+
+> Deletes a user's aspiration
