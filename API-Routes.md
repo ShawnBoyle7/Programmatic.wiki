@@ -69,3 +69,21 @@
 **DELETE** `/api/aspirations/:aspirationId`
 
 > Deletes a user's aspiration
+
+# Votes: *
+
+**POST** `/api/votes`
+
+> Creates a new vote
+
+**GET** `/api/lessons/:lessonId/votes`
+
+> Fetches data for all the votes on a lesson
+
+**PUT** `/api/votes/:voteId`
+
+> Updates a user's vote to an upvote or downvote
+
+**DELETE** `/api/votes/:voteId`
+
+> Deletes a user's vote
