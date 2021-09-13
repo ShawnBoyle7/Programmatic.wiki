@@ -4,14 +4,6 @@
 
 > Routes user to the splash page | homepage
 
-**GET** `/signup`
-
-> Routes user to a signup form to register an account
-
-**GET** `/login`
-
-> Routes user to a login form to log into their account
-
 **GET** `/profile`
 
 > Routes user to their profile
