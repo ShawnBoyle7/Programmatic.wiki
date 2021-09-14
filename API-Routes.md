@@ -26,13 +26,9 @@
 
 > Fetches data for a specific course
 
-**GET** `/api/courses/:courseId/lessons`
+**GET** `/api/lessons`
 
-> Fetches data for all lessons of a specific course
-
-**GET** `/api/lessons/:lessonId`
-
-> Fetches data for a specific lesson
+> Fetches data for all lessons
 
 # Comments:
 
