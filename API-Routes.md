@@ -22,10 +22,6 @@
 
 > Fetches data for all courses
 
-**GET** `/api/courses/:courseId`
-
-> Fetches data for a specific course
-
 **GET** `/api/lessons`
 
 > Fetches data for all lessons
