@@ -1,16 +1,16 @@
-# Welcome to the Algovisuo wiki!
+# Welcome to the Programmatic wiki!
 
-## [Feature List](https://github.com/ShawnBoyle7/algovisuo/wiki/Feature-List)
-List of features for Algovisuo.
+## [Feature List](https://github.com/ShawnBoyle7/Programmatic/wiki/Feature-List)
+List of features for Programmatic.
 
-## [Frontend Routes](https://github.com/ShawnBoyle7/algovisuo/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/ShawnBoyle7/Programmatic/wiki/Frontend-Routes)
 Routes that the user can navigate to in the browser.
 
-## [API Routes](https://github.com/ShawnBoyle7/algovisuo/wiki/API-Routes)
+## [API Routes](https://github.com/ShawnBoyle7/Programmatic/wiki/API-Routes)
 Routes on the backend that the frontend will fetch to for data.
 
-## [Database Schema](https://github.com/ShawnBoyle7/algovisuo/wiki/Database-Schema)
-The schema for the database structure of Algovisuo.
+## [Database Schema](https://github.com/ShawnBoyle7/Programmatic/wiki/Database-Schema)
+The schema for the database structure of Programmatic.
 
-## [User Stories](https://github.com/ShawnBoyle7/algovisuo/wiki/User-Stories)
+## [User Stories](https://github.com/ShawnBoyle7/Programmatic/wiki/User-Stories)
 User stories for how the website should navigate.
