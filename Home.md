@@ -15,5 +15,5 @@ The schema for the database structure of Programmatic.
 ## [User Stories](https://github.com/ShawnBoyle7/Programmatic/wiki/User-Stories)
 User stories for how the website should navigate.
 
-## [Redux State](https://github.com/ShawnBoyle7/Programmatic/wiki/State)
+## [State](https://github.com/ShawnBoyle7/Programmatic/wiki/State)
 This is a representation of our redux store.
