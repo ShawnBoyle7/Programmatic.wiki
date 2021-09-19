@@ -26,15 +26,10 @@
 * Users can leave comments on lessons
 * Users can update and delete their own comments
 
-# 6. REPL *
-
-* Integration on each lesson page 
-* Syntax highlighting *
-
-# 7. Likes *
+# 6. Votes *
 
 * Users can upvote/downvote lessons
 
-# 8. AWS Integration *
+# 7. AWS Integration *
 
 * Users can upload profile pictures
