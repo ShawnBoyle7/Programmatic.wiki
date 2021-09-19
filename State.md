@@ -2,7 +2,7 @@
 {
     "session": {
         "user": {
-            "id": 1,
+            "id": \`1\`,
             "first_name": "ChetMan",
             "last_name": "Chaote",
             "username": "Demo-User",
