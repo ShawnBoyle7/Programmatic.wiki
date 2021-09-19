@@ -59,7 +59,7 @@
         * Course content (all the lessons in the course)
     * I want to be able to click on a specific lesson
         * So that I can:
-            * View the lesson (Lesson content, A REPL, Algorithm visualizations when applicable)
+            * View the lesson (Lesson content, Algorithm visualizations when applicable)
             * Upvote or downvote a lesson
             * Read and leave comments on the lesson
 
