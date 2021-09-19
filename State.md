@@ -2,8 +2,8 @@
 {
     "session": {
         "user": {
-            "id": 1,
-            "first_name": "ChetMan",
+            "id": `1`,
+            "first_name": `"ChetMan"`,
             "last_name": "Chaote",
             "username": "Demo-User",
             "email": "demo@user.com",
