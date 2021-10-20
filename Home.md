@@ -3,6 +3,9 @@
 ## [Feature List](https://github.com/ShawnBoyle7/Programmatic/wiki/Feature-List)
 List of features for Programmatic.
 
+## [React Components](https://github.com/ShawnBoyle7/Programmatic/wiki/React-Components)
+List of React Components on Programmatic.
+
 ## [Frontend Routes](https://github.com/ShawnBoyle7/Programmatic/wiki/Frontend-Routes)
 Routes that the user can navigate to in the browser.
 
