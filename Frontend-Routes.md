@@ -21,3 +21,7 @@
 **GET** `/lessons/:id`
 
 > Routes user to a specific lesson page
+
+# Visualizations:
+
+**GET** `/visualizations`
